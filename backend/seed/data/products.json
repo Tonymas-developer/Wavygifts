@@ -1,0 +1,302 @@
+[
+  {
+    "slug": "diamond-women-ring",
+    "name": "Diamond women Ring",
+    "image": "assets/uploads/products/diamond-women-ring.jpg",
+    "price": 27900.0,
+    "rating": 2.0,
+    "reviewsCount": 1,
+    "delivery": "Standard Delivery",
+    "customizable": true
+  },
+  {
+    "slug": "women-gift-set",
+    "name": "Women gift set",
+    "image": "assets/uploads/products/women-gift-set.jpg",
+    "price": 29900.0,
+    "rating": 3.0,
+    "reviewsCount": 2,
+    "delivery": "Standard Delivery",
+    "customizable": false
+  },
+  {
+    "slug": "led-light-flower-with-rose",
+    "name": "Led Light Flower With Rose",
+    "image": "assets/uploads/products/1768774771_0_Screenshot_20260118_232234_AliExpress.jpg",
+    "price": 25900.0,
+    "rating": 1.0,
+    "reviewsCount": 1,
+    "delivery": "Standard Delivery",
+    "customizable": false
+  },
+  {
+    "slug": "teddy-bear-for-romantic-gift",
+    "name": "Teddy Bear For Romantic Gift",
+    "image": "assets/uploads/products/1768647407_0_Screenshot_20260117_115718_AliExpress.jpg",
+    "price": 29900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": false
+  },
+  {
+    "slug": "customized-fan-card",
+    "name": "Customized Fan Card",
+    "image": "assets/uploads/products/customized-fan-card.jpg",
+    "price": 49000.0,
+    "rating": 5.0,
+    "reviewsCount": 1,
+    "delivery": "Standard Delivery",
+    "customizable": true
+  },
+  {
+    "slug": "customized-shirt",
+    "name": "Customized Shirt",
+    "image": "assets/uploads/products/customized-shirt.jpg",
+    "price": 29900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": true
+  },
+  {
+    "slug": "customized-letter",
+    "name": "Customized Letter",
+    "image": "assets/uploads/products/customized-letter.jpg",
+    "price": 29900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": true
+  },
+  {
+    "slug": "customized-photo-frame",
+    "name": "Customized Photo Frame",
+    "image": "assets/uploads/products/customized-photo-frame-1.jpg",
+    "price": 29900.0,
+    "rating": 1.0,
+    "reviewsCount": 2,
+    "delivery": "Standard Delivery",
+    "customizable": true
+  },
+  {
+    "slug": "customized-pendant-necklace",
+    "name": "Customized Pendant Necklace",
+    "image": "assets/uploads/products/customized-pendant-necklace-1.jpg",
+    "price": 27900.0,
+    "rating": 1.0,
+    "reviewsCount": 1,
+    "delivery": "Standard Delivery",
+    "customizable": true
+  },
+  {
+    "slug": "luxury-men-watch",
+    "name": "Luxury Men Watch",
+    "image": "assets/uploads/products/luxury-men-watch.jpg",
+    "price": 35900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": false
+  },
+  {
+    "slug": "customized-men-bracelet",
+    "name": "Customized Men Bracelet",
+    "image": "assets/uploads/products/customized-men-bracelet.jpg",
+    "price": 28900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": true
+  },
+  {
+    "slug": "men-necklace",
+    "name": "Men Necklace",
+    "image": "assets/uploads/products/1768775148_0_Screenshot_20260118_232906_AliExpress.jpg",
+    "price": 27900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": false
+  },
+  {
+    "slug": "customized-bracelet-for-women",
+    "name": "Customized Bracelet For Women",
+    "image": "assets/uploads/products/customized-bracelet-for-women.jpg",
+    "price": 30900.0,
+    "rating": 1.0,
+    "reviewsCount": 1,
+    "delivery": "Standard Delivery",
+    "customizable": true
+  },
+  {
+    "slug": "artificial-flowers-gift-bouquet",
+    "name": "Artificial Flowers Gift Bouquet",
+    "image": "assets/uploads/products/artificial-flowers-gift-bouquet.jpg",
+    "price": 31900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": false
+  },
+  {
+    "slug": "rose-flower-bouquet",
+    "name": "Rose Flower Bouquet",
+    "image": "assets/uploads/products/1769674482_0_Screenshot_20260129_091124_Instacart.jpg",
+    "price": 35900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": false
+  },
+  {
+    "slug": "customized-picture-frame",
+    "name": "Customized Picture Frame",
+    "image": "assets/uploads/products/customized-picture-frame.jpg",
+    "price": 29900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": true
+  },
+  {
+    "slug": "i-love-you-stainless-steel-couple-rings",
+    "name": "I Love You Stainless Steel Couple Rings",
+    "image": "assets/uploads/products/i-love-you-stainless-steel-couple-rings.jpg",
+    "price": 29900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": true
+  },
+  {
+    "slug": "artificial-rose-flowers-bouquet",
+    "name": "Artificial Rose Flowers  Bouquet",
+    "image": "assets/uploads/products/1769441419_0_Screenshot_20260126_163223_Instacart.jpg",
+    "price": 35900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": false
+  },
+  {
+    "slug": "customized-document-with-envelope",
+    "name": "Customized document with envelope",
+    "image": "assets/uploads/products/customized-document-with-envelope.jpg",
+    "price": 34900.0,
+    "rating": 5.0,
+    "reviewsCount": 1,
+    "delivery": "Standard Delivery",
+    "customizable": true
+  },
+  {
+    "slug": "ladies-watch",
+    "name": "Ladies Watch",
+    "image": "assets/uploads/products/ladies-watch.jpg",
+    "price": 29900.0,
+    "rating": 5.0,
+    "reviewsCount": 1,
+    "delivery": "Standard Delivery",
+    "customizable": false
+  },
+  {
+    "slug": "7-rose-soap-bouquet-flower",
+    "name": "7 Rose Soap Bouquet Flower",
+    "image": "assets/uploads/products/7-rose-soap-bouquet-flower.jpg",
+    "price": 39900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": false
+  },
+  {
+    "slug": "jewelry-rose-gift-box",
+    "name": "Jewelry Rose Gift Box",
+    "image": "assets/uploads/products/jewelry-rose-gift-box.jpg",
+    "price": 29900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": false
+  },
+  {
+    "slug": "colourful-teddy-bear",
+    "name": "Colourful teddy bear",
+    "image": "assets/uploads/products/colourful-teddy-bear-1.jpg",
+    "price": 29900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": true
+  },
+  {
+    "slug": "customized-cup",
+    "name": "Customized Cup",
+    "image": "assets/uploads/products/customized-cup.jpg",
+    "price": 35900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": true
+  },
+  {
+    "slug": "customized-heart-necklace",
+    "name": "Customized Heart Necklace",
+    "image": "assets/uploads/products/customized-heart-necklace.jpg",
+    "price": 37900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": true
+  },
+  {
+    "slug": "i-love-you-box",
+    "name": "I love you box",
+    "image": "assets/uploads/products/i-love-you-box-1.jpg",
+    "price": 39900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": false
+  },
+  {
+    "slug": "customized-led-light-image",
+    "name": "Customized led light image",
+    "image": "assets/uploads/products/customized-led-light-image-1.jpg",
+    "price": 35900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": true
+  },
+  {
+    "slug": "artificial-crochet-bouquet",
+    "name": "Artificial crochet Bouquet",
+    "image": "assets/uploads/products/artificial-crochet-bouquet-1.jpg",
+    "price": 39900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": false
+  },
+  {
+    "slug": "couple-rose-bracelet",
+    "name": "Couple rose bracelet",
+    "image": "assets/uploads/products/couple-rose-bracelet-1.jpg",
+    "price": 29900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": false
+  },
+  {
+    "slug": "customized-cap",
+    "name": "Customized Cap",
+    "image": "assets/uploads/products/customized-cap.jpg",
+    "price": 28900.0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "delivery": "Standard Delivery",
+    "customizable": true
+  }
+]

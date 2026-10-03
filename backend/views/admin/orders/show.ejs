@@ -1,0 +1,95 @@
+<div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+  <div>
+    <h2 class="h5 mb-1"><%= order.reference %></h2>
+    <span class="badge-status badge-<%= order.status %>"><%= order.status.replace('_',' ') %></span>
+    <span class="badge-status badge-<%= order.paymentStatus %>"><%= order.paymentStatus %></span>
+  </div>
+  <a href="/admin/orders" class="btn btn-sm btn-outline-secondary">&larr; Back to orders</a>
+</div>
+
+<div class="row g-3">
+  <div class="col-lg-8 d-flex flex-column gap-3">
+    <div class="admin-card">
+      <h3 class="h6 mb-3">Items</h3>
+      <table class="table align-middle mb-0">
+        <thead><tr><th>Item</th><th>Qty</th><th>Price</th><th>Subtotal</th></tr></thead>
+        <tbody>
+          <% order.items.forEach(function(i) { %>
+          <tr>
+            <td>
+              <div class="d-flex align-items-center gap-2">
+                <img src="<%= i.image ? img(i.image, 'thumb') : '/assets/brand/favicon-32.png' %>" class="product-thumb">
+                <div>
+                  <div class="fw-semibold small"><%= i.name %></div>
+                  <% if (i.customization) { %><div class="text-muted" style="font-size:0.75rem;">Note: <%= i.customization %></div><% } %>
+                </div>
+              </div>
+            </td>
+            <td><%= i.quantity %></td>
+            <td>₦<%= i.price.toLocaleString('en-NG', {minimumFractionDigits:0}) %></td>
+            <td>₦<%= (i.price * i.quantity).toLocaleString('en-NG', {minimumFractionDigits:0}) %></td>
+          </tr>
+          <% }) %>
+        </tbody>
+      </table>
+      <hr>
+      <div class="d-flex justify-content-between small"><span>Subtotal</span><span>₦<%= order.subtotal.toLocaleString('en-NG', {minimumFractionDigits:0}) %></span></div>
+      <div class="d-flex justify-content-between small"><span>Delivery fee</span><span>₦<%= order.deliveryFee.toLocaleString('en-NG', {minimumFractionDigits:0}) %></span></div>
+      <% if (order.cashbackApplied > 0) { %>
+      <div class="d-flex justify-content-between small text-success"><span>Cashback applied</span><span>-₦<%= order.cashbackApplied.toLocaleString('en-NG', {minimumFractionDigits:0}) %></span></div>
+      <% } %>
+      <div class="d-flex justify-content-between fw-bold mt-1"><span>Total</span><span>₦<%= order.total.toLocaleString('en-NG', {minimumFractionDigits:0}) %></span></div>
+    </div>
+
+    <div class="admin-card">
+      <h3 class="h6 mb-3">Tracking timeline</h3>
+      <ul class="list-unstyled mb-0">
+        <% order.trackingUpdates.slice().reverse().forEach(function(t) { %>
+        <li class="mb-2 pb-2 border-bottom">
+          <span class="badge-status badge-<%= t.status %>"><%= t.status.replace('_',' ') %></span>
+          <span class="text-muted small ms-2"><%= new Date(t.at).toLocaleString() %></span>
+          <% if (t.note) { %><div class="small mt-1"><%= t.note %></div><% } %>
+        </li>
+        <% }) %>
+      </ul>
+
+      <form method="POST" action="/admin/orders/<%= order._id %>/status" class="d-flex gap-2 flex-wrap mt-3">
+        <select name="status" class="form-select form-select-sm" style="width:190px;">
+          <% ['processing','confirmed','shipped','out_for_delivery','delivered','cancelled'].forEach(function(s) { %>
+          <option value="<%= s %>" <%= order.status === s ? 'selected' : '' %>><%= s.replace('_',' ') %></option>
+          <% }) %>
+        </select>
+        <input type="text" name="note" class="form-control form-control-sm" placeholder="Note (optional)" style="width:220px;">
+        <button class="btn btn-sm btn-brand">Update status</button>
+      </form>
+
+      <% if (order.paymentStatus !== 'paid') { %>
+      <form method="POST" action="/admin/orders/<%= order._id %>/mark-paid" class="mt-2" data-confirm="Mark this order as paid manually? Only do this if payment was confirmed outside the automatic flow.">
+        <button class="btn btn-sm btn-outline-success">Mark as paid manually</button>
+      </form>
+      <% } %>
+    </div>
+  </div>
+
+  <div class="col-lg-4 d-flex flex-column gap-3">
+    <div class="admin-card">
+      <h3 class="h6 mb-2">Customer</h3>
+      <% if (order.user) { %>
+      <div class="fw-semibold"><%= order.user.name %></div>
+      <div class="text-muted small"><%= order.user.email %></div>
+      <div class="text-muted small"><%= order.user.phone || '' %></div>
+      <a href="/admin/customers/<%= order.user._id %>" class="small">View customer &rarr;</a>
+      <% } else { %>
+      <div class="text-muted small">Guest checkout — <%= order.guestEmail %></div>
+      <% } %>
+    </div>
+
+    <div class="admin-card">
+      <h3 class="h6 mb-2">Delivery to</h3>
+      <div class="small"><%= order.recipient.name %></div>
+      <div class="small"><%= order.recipient.phone %></div>
+      <div class="small"><%= order.recipient.street %>, <%= order.recipient.city %>, <%= order.recipient.state %> <%= order.recipient.zip || '' %></div>
+      <div class="small text-muted"><%= order.country ? order.country.name : '' %></div>
+    </div>
+  </div>
+</div>

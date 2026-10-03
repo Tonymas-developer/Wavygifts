@@ -1,0 +1,51 @@
+<div class="row g-3">
+  <div class="col-lg-4">
+    <div class="admin-card">
+      <h3 class="h6 mb-3">Add category</h3>
+      <form method="POST" action="/admin/categories">
+        <div class="mb-2">
+          <label class="form-label">Name</label>
+          <input type="text" name="name" class="form-control" required>
+        </div>
+        <div class="mb-2">
+          <label class="form-label">Icon <span class="text-muted small">(Bootstrap Icons class)</span></label>
+          <input type="text" name="icon" class="form-control" value="bi-gift" placeholder="e.g. bi-flower1">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Sort order</label>
+          <input type="number" name="sort_order" class="form-control" value="0">
+        </div>
+        <button class="btn btn-brand btn-sm w-100">Add category</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="col-lg-8">
+    <div class="admin-card">
+      <h3 class="h6 mb-3">Categories (<%= categories.length %>)</h3>
+      <div class="table-responsive">
+        <table class="table table-sm align-middle mb-0">
+          <thead><tr><th>Icon</th><th>Name</th><th>Slug</th><th>Sort</th><th></th></tr></thead>
+          <tbody>
+            <% categories.forEach(function(c) { %>
+            <form method="POST" action="/admin/categories/<%= c._id %>" id="form-<%= c._id %>"></form>
+            <tr>
+              <td style="width:60px;"><i class="bi <%= c.icon %>"></i></td>
+              <td><input form="form-<%= c._id %>" type="text" name="name" value="<%= c.name %>" class="form-control form-control-sm"></td>
+              <td class="text-muted small"><%= c.slug %></td>
+              <td style="width:90px;"><input form="form-<%= c._id %>" type="number" name="sort_order" value="<%= c.sortOrder %>" class="form-control form-control-sm"></td>
+              <td class="text-end" style="white-space:nowrap;">
+                <input form="form-<%= c._id %>" type="hidden" name="icon" value="<%= c.icon %>">
+                <button form="form-<%= c._id %>" class="btn btn-sm btn-outline-secondary" type="submit">Save</button>
+                <form method="POST" action="/admin/categories/<%= c._id %>/delete" class="d-inline" data-confirm="Remove <%= c.name %>? Products in this category will keep it, but it won't be filterable anymore.">
+                  <button class="btn btn-sm btn-outline-danger" type="submit"><i class="bi bi-trash"></i></button>
+                </form>
+              </td>
+            </tr>
+            <% }) %>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>

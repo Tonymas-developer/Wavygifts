@@ -1,0 +1,123 @@
+<div class="admin-card" style="max-width: 820px;">
+  <form method="POST" action="<%= product ? '/admin/products/' + product._id : '/admin/products' %>" enctype="multipart/form-data">
+
+    <div class="row g-3">
+      <div class="col-md-8">
+        <label class="form-label">Product name</label>
+        <input type="text" name="name" class="form-control" value="<%= product ? product.name : '' %>" required>
+      </div>
+      <div class="col-md-4">
+        <label class="form-label">Slug <span class="text-muted small">(optional)</span></label>
+        <input type="text" name="slug" class="form-control" value="<%= product ? product.slug : '' %>" placeholder="auto from name">
+      </div>
+
+      <div class="col-md-4">
+        <label class="form-label">Price (₦)</label>
+        <input type="number" step="0.01" name="price" class="form-control" value="<%= product ? product.price : '' %>" required>
+      </div>
+      <div class="col-md-4">
+        <label class="form-label">Compare-at price <span class="text-muted small">(optional)</span></label>
+        <input type="number" step="0.01" name="compare_at_price" class="form-control" value="<%= product && product.compareAtPrice ? product.compareAtPrice : '' %>">
+      </div>
+      <div class="col-md-4">
+        <label class="form-label">Category</label>
+        <select name="category" class="form-select">
+          <option value="">— None —</option>
+          <% categories.forEach(function(c) { %>
+          <option value="<%= c._id %>" <%= product && product.category && product.category.toString() === c._id.toString() ? 'selected' : '' %>><%= c.name %></option>
+          <% }) %>
+        </select>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Delivery type</label>
+        <select name="delivery_type" class="form-select">
+          <% ['Standard Delivery','Same Day Delivery','Express Delivery'].forEach(function(dt) { %>
+          <option value="<%= dt %>" <%= product && product.deliveryType === dt ? 'selected' : '' %>><%= dt %></option>
+          <% }) %>
+        </select>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Stock status</label>
+        <select name="stock_status" class="form-select">
+          <option value="in_stock" <%= !product || product.stockStatus === 'in_stock' ? 'selected' : '' %>>In stock</option>
+          <option value="out_of_stock" <%= product && product.stockStatus === 'out_of_stock' ? 'selected' : '' %>>Out of stock</option>
+        </select>
+      </div>
+
+      <div class="col-12">
+        <label class="form-label">Short description <span class="text-muted small">(shown under the price)</span></label>
+        <input type="text" name="short_description" class="form-control" value="<%= product ? product.shortDescription : '' %>" maxlength="200">
+      </div>
+      <div class="col-12">
+        <label class="form-label">Full description</label>
+        <textarea name="description" class="form-control" rows="4"><%= product ? product.description : '' %></textarea>
+      </div>
+
+      <div class="col-12 d-flex gap-4 flex-wrap">
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" name="customizable" id="customizable" <%= product && product.customizable ? 'checked' : '' %>>
+          <label class="form-check-label" for="customizable">Customizable (buyer can add a note)</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" name="active" id="active" <%= !product || product.active ? 'checked' : '' %>>
+          <label class="form-check-label" for="active">Active (visible on the storefront)</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" name="available_everywhere" id="available_everywhere" <%= !product || product.availableEverywhere ? 'checked' : '' %>>
+          <label class="form-check-label" for="available_everywhere">Available in every country</label>
+        </div>
+      </div>
+
+      <div class="col-12" id="countriesBlock">
+        <label class="form-label">Countries available in <span class="text-muted small">(only used if "available everywhere" is unchecked)</span></label>
+        <select name="countries" class="form-select" multiple size="5">
+          <% countries.forEach(function(c) { %>
+          <option value="<%= c._id %>" <%= product && product.countriesAvailable && product.countriesAvailable.some(function(id){return id.toString() === c._id.toString();}) ? 'selected' : '' %>><%= c.name %></option>
+          <% }) %>
+        </select>
+      </div>
+
+      <% if (product && product.images && product.images.length) { %>
+      <div class="col-12">
+        <label class="form-label">Current images</label>
+        <div class="image-thumb-row">
+          <% product.images.forEach(function(imageUrl, i) {
+               var src = /^(https?:)?\/\//.test(imageUrl) || imageUrl.charAt(0) === '/' ? imageUrl : '/' + imageUrl; %>
+          <div class="image-thumb">
+            <img src="<%= img(src, 'thumb') %>" alt="Product image <%= i + 1 %>">
+            <%# The remove button submits a separate form (declared below, outside this form) via the form="" attribute. Nested <form> tags are invalid HTML and made the old button submit the edit form instead. %>
+            <button type="submit" form="remove-image-<%= i %>" title="Remove" aria-label="Remove image <%= i + 1 %>">&times;</button>
+          </div>
+          <% }) %>
+        </div>
+      </div>
+      <% } %>
+
+      <div class="col-12">
+        <label class="form-label"><%= product ? 'Add more images' : 'Product images' %></label>
+        <input type="file" name="images" class="form-control" accept="image/*" multiple>
+        <div class="form-text">JPG, PNG or WebP. Up to 8 images, 8MB each.</div>
+      </div>
+    </div>
+
+    <hr class="my-4">
+    <button type="submit" class="btn btn-brand px-4"><%= product ? 'Save changes' : 'Create product' %></button>
+    <a href="/admin/products" class="btn btn-outline-secondary">Cancel</a>
+  </form>
+
+  <% if (product && product.images && product.images.length) { %>
+    <% product.images.forEach(function(imageUrl, i) { %>
+  <form id="remove-image-<%= i %>" method="POST" action="/admin/products/<%= product._id %>/images/remove" data-confirm="Remove this image?" class="d-none">
+    <input type="hidden" name="image" value="<%= imageUrl %>">
+  </form>
+    <% }) %>
+  <% } %>
+</div>
+
+<script>
+  document.getElementById('available_everywhere').addEventListener('change', function () {
+    document.getElementById('countriesBlock').style.display = this.checked ? 'none' : 'block';
+  });
+  document.getElementById('available_everywhere').dispatchEvent(new Event('change'));
+</script>

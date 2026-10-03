@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ec4899">
+    <title>Register | Wavygifts</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/brand/logo.png"
+    />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/brand/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.json">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="auth-wrapper">
+        <div class="auth-card">
+            <div class="row g-0">
+                <div class="col-lg-5 d-none d-lg-block">
+                    <div class="auth-side">
+                        <a href="index.html" class="auth-logo-link"><img class="auth-brand-logo" src="assets/brand/favicon.png" alt="Wavygifts"></a>
+                        <p class="mb-4" style="color: rgba(255,255,255,0.85);">
+                            Send flowers, cakes, and gifts to your loved ones anywhere in the world — customized, paid securely, and tracked door to door.
+                        </p>
+                        <ul class="list-unstyled" style="color: rgba(255,255,255,0.85);">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill me-2"></i> International delivery</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill me-2"></i> Secure payments via Korapay</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill me-2"></i> Real-time order tracking</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="auth-form">
+
+                        <div class="mb-4">
+                            <h3 class="fw-bold mb-1">Create your account</h3>
+                            <p class="text-muted mb-0">Start sending gifts to your loved ones worldwide.</p>
+                        </div>
+
+
+
+                        <a href="/auth/google/start.php" class="btn btn-google w-100 mb-3" rel="nofollow">
+    <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+        <path fill="#4285F4" d="M17.64 9.2c0-.64-.06-1.25-.16-1.84H9v3.48h4.84a4.14 4.14 0 0 1-1.8 2.72v2.26h2.92c1.7-1.57 2.68-3.88 2.68-6.62z"/>
+        <path fill="#34A853" d="M9 18c2.43 0 4.47-.8 5.96-2.18l-2.92-2.26c-.8.54-1.84.86-3.04.86-2.34 0-4.32-1.58-5.03-3.7H.96v2.33A9 9 0 0 0 9 18z"/>
+        <path fill="#FBBC05" d="M3.97 10.72a5.4 5.4 0 0 1 0-3.44V4.95H.96a9 9 0 0 0 0 8.1l3.01-2.33z"/>
+        <path fill="#EA4335" d="M9 3.58c1.32 0 2.5.45 3.44 1.35l2.58-2.58C13.46.9 11.43 0 9 0A9 9 0 0 0 .96 4.95l3.01 2.33C4.68 5.16 6.66 3.58 9 3.58z"/>
+    </svg>
+    <span>Continue with Google</span>
+</a>
+                        <div class="auth-divider">or</div>
+
+                        <form method="POST" action="/register">
+                            <input type="hidden" name="csrf_token" value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5">
+                            <div class="mb-3">
+                                <label class="form-label">Full Name</label>
+                                <input type="text" name="name" class="form-control" value="" autocomplete="name" placeholder="e.g. Ada Lovelace" required autofocus>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Email Address</label>
+                                <input type="email" name="email" class="form-control" value="" autocomplete="email" placeholder="you@example.com" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Phone Number</label>
+                                <input type="tel" name="phone" class="form-control" value="" autocomplete="tel" placeholder="e.g. +234 802 345 6789">
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Where are you paying from?</label>
+                                <select name="billing_country_id" class="form-select">
+                                            <option value="38"
+                            selected>
+                            Nigeria &middot; NGN                        </option>
+                                            <option value="39"
+                            >
+                            Ghana &middot; GHS                        </option>
+                                    </select>
+                                <div class="form-text">
+                                    Sets the currency you're charged in and the payment methods you'll see. You can change it any time from your profile.
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-sm-6 mb-3">
+                                    <label class="form-label">Password</label>
+                                    <input type="password" name="password" class="form-control" autocomplete="new-password" placeholder="At least 6 characters" required>
+                                </div>
+                                <div class="col-sm-6 mb-3">
+                                    <label class="form-label">Confirm Password</label>
+                                    <input type="password" name="confirm_password" class="form-control" autocomplete="new-password" placeholder="Re-enter your password" required>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Security question: What is 9 + 7?</label>
+                                <input type="text" name="captcha" class="form-control" inputmode="numeric" autocomplete="off" placeholder="Enter the answer" required>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-pill w-100 fw-bold py-2">Create Account</button>
+                        </form>
+
+                        <p class="mt-4 mb-0 text-center text-muted">
+                            Already have an account? <a href="login.html" class="fw-semibold">Login</a>
+                        </p>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/store-app.js"></script>
+</body>
+
+</html>

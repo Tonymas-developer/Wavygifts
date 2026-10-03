@@ -1,0 +1,25 @@
+<aside class="admin-sidebar" id="adminSidebar">
+  <div class="brand"><span class="dot"></span> Admin </div>
+  <nav class="admin-nav">
+    <a href="/admin" class="<%= currentPath === '/' ? 'active' : '' %>"><i class="bi bi-speedometer2"></i> Dashboard</a>
+
+    <div class="nav-section">Catalog</div>
+    <a href="/admin/products" class="<%= currentPath && currentPath.startsWith('/products') ? 'active' : '' %>"><i class="bi bi-box-seam"></i> Products</a>
+    <a href="/admin/categories" class="<%= currentPath && currentPath.startsWith('/categories') ? 'active' : '' %>"><i class="bi bi-tags"></i> Categories</a>
+
+    <div class="nav-section">Sales</div>
+    <a href="/admin/orders" class="<%= currentPath && currentPath.startsWith('/orders') ? 'active' : '' %>"><i class="bi bi-receipt"></i> Orders</a>
+    <a href="/admin/customers" class="<%= currentPath && currentPath.startsWith('/customers') ? 'active' : '' %>"><i class="bi bi-people"></i> Customers</a>
+    <a href="/admin/reviews" class="<%= currentPath && currentPath.startsWith('/reviews') ? 'active' : '' %>"><i class="bi bi-chat-square-heart"></i> Reviews</a>
+    <a href="/admin/cashback" class="<%= currentPath && currentPath.startsWith('/cashback') ? 'active' : '' %>"><i class="bi bi-piggy-bank"></i> Cashback</a>
+
+    <div class="nav-section">Settings</div>
+    <a href="/admin/countries" class="<%= currentPath && currentPath.startsWith('/countries') ? 'active' : '' %>"><i class="bi bi-globe-americas"></i> Countries</a>
+    <a href="/admin/settings" class="<%= currentPath && currentPath.startsWith('/settings') ? 'active' : '' %>"><i class="bi bi-gear"></i> Site Settings</a>
+  </nav>
+  <div class="sidebar-footer">
+    <a href="/index.html" target="_blank" class="text-decoration-none" style="color:#cbd5e1;"><i class="bi bi-box-arrow-up-right"></i> View storefront</a>
+    <br>
+    <a href="/admin/logout" class="text-decoration-none" style="color:#f87171;"><i class="bi bi-power"></i> Log out</a>
+  </div>
+</aside>

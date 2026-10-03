@@ -1,0 +1,1235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ec4899" />
+    <title>Terms of Service | Wavygifts</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/brand/logo.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="assets/brand/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="assets/css/style.css?v=1789496163" rel="stylesheet" />
+  </head>
+
+  <body>
+    <nav class="navbar main-navbar sticky-top">
+      <div class="container">
+        <button
+          class="nav-icon-btn d-lg-none"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#mobileMenu"
+          aria-label="Open menu"
+        >
+          <i class="bi bi-list"></i>
+        </button>
+
+        <a class="navbar-brand" href="index.html">
+          <img
+            class="site-logo site-logo-header"
+            src="assets/brand/favicon.png"
+            alt="Wavygifts"
+          />
+        </a>
+
+        <ul
+          class="nav nav-links-desktop d-none d-lg-flex align-items-center mb-0"
+        >
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="products.html">Shop Gifts</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="support.html">Support</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle"
+              href="#"
+              id="countryDropdown"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              <i class="bi bi-geo-alt-fill"></i>
+              Select Country
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="countryDropdown">
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="6" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">
+                    United States
+                  </button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="10" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Canada</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="13" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Germany</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="5" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">
+                    United Kingdom
+                  </button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="7" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Australia</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="12" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">France</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="26" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">
+                    Switzerland
+                  </button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="14" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Italy</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="24" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Spain</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="8" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Belgium</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="21" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Poland</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="41" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Austria</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="15" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Japan</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="16" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Malaysia</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="17" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Mexico</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="18" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">
+                    Netherlands
+                  </button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="25" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Sweden</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="40" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Ireland</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="38" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Nigeria</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="9" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Brazil</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="11" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">China</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="19" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">
+                    New Zealand
+                  </button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="20" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Norway</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="22" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Portugal</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="23" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Singapore</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="27" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Thailand</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="28" />
+                  <input type="hidden" name="redirect_to" value="/support" />
+                  <button type="submit" class="dropdown-item">Vietnam</button>
+                </form>
+              </li>
+            </ul>
+          </li>
+        </ul>
+
+        <div class="navbar-end-actions d-flex align-items-center gap-2">
+          <div class="dropdown more-from-tp-dropdown">
+            <button
+              class="nav-icon-btn nav-icon-btn-more dropdown-toggle"
+              type="button"
+              id="moreFromTpDropdown"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+              aria-label="More from TP"
+            >
+              <i class="bi bi-stars"></i>
+            </button>
+            <div
+              class="dropdown-menu dropdown-menu-end more-from-tp-menu"
+              aria-labelledby="moreFromTpDropdown"
+            >
+              <div class="more-from-tp-header">
+                <span class="more-from-tp-kicker">More from TP</span>
+                <h2 class="more-from-tp-title">Explore the TP network</h2>
+              </div>
+              <a
+                class="more-from-tp-item"
+                href="https://topherprofilestp.com"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="more-from-tp-icon"
+                  ><i class="bi bi-person-badge"></i
+                ></span>
+                <span class="more-from-tp-copy">
+                  <span class="more-from-tp-label">Buy account</span>
+                  <span class="more-from-tp-desc"
+                    >Get an account at Topher Profiles TP</span
+                  >
+                </span>
+                <i class="bi bi-arrow-up-right more-from-tp-arrow"></i>
+              </a>
+              <a
+                class="more-from-tp-item"
+                href="https://mytpsms.com"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="more-from-tp-icon"
+                  ><i class="bi bi-chat-dots"></i
+                ></span>
+                <span class="more-from-tp-copy">
+                  <span class="more-from-tp-label">Buy number</span>
+                  <span class="more-from-tp-desc"
+                    >Virtual SMS numbers for OTP</span
+                  >
+                </span>
+                <i class="bi bi-arrow-up-right more-from-tp-arrow"></i>
+              </a>
+              <a
+                class="more-from-tp-item"
+                href="https://mytpboost.com"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="more-from-tp-icon"
+                  ><i class="bi bi-graph-up-arrow"></i
+                ></span>
+                <span class="more-from-tp-copy">
+                  <span class="more-from-tp-label">Boost engagement</span>
+                  <span class="more-from-tp-desc"
+                    >Grow visibility with MyTPBoost</span
+                  >
+                </span>
+                <i class="bi bi-arrow-up-right more-from-tp-arrow"></i>
+              </a>
+            </div>
+          </div>
+
+          <a class="nav-icon-btn" href="login.html" aria-label="Login">
+            <i class="bi bi-person"></i>
+          </a>
+          <a
+            class="nav-icon-btn nav-icon-btn-dark position-relative"
+            href="cart.html"
+            aria-label="Cart"
+          >
+            <i class="bi bi-bag"></i>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <div
+      class="offcanvas offcanvas-start offcanvas-mobile-menu"
+      tabindex="-1"
+      id="mobileMenu"
+    >
+      <div class="offcanvas-header">
+        <a class="navbar-brand" href="index.html">
+          <img
+            class="site-logo site-logo-header"
+            src="assets/brand/favicon.png"
+            alt="Wavygifts"
+          />
+        </a>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="offcanvas-body d-flex flex-column">
+        <a class="nav-link" href="index.html"
+          ><i class="bi bi-house"></i> Home</a
+        >
+        <a class="nav-link" href="products.html"
+          ><i class="bi bi-shop"></i> Shop Gifts</a
+        >
+        <a class="nav-link active" href="support.html"
+          ><i class="bi bi-chat-dots"></i> Support</a
+        >
+        <a class="nav-link" href="cart.html"><i class="bi bi-bag"></i> Cart</a>
+
+        <hr />
+        <div
+          class="px-2 mb-1 text-muted small fw-semibold text-uppercase"
+          style="letter-spacing: 0.08em"
+        >
+          Delivering To
+        </div>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="6" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> United States
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="10" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Canada
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="13" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Germany
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="5" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> United Kingdom
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="7" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Australia
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="12" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> France
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="26" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Switzerland
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="14" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Italy
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="24" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Spain
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="8" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Belgium
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="21" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Poland
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="41" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Austria
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="15" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Japan
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="16" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Malaysia
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="17" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Mexico
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="18" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Netherlands
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="25" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Sweden
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="40" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Ireland
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="38" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Nigeria
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="9" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Brazil
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="11" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> China
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="19" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> New Zealand
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="20" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Norway
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="22" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Portugal
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="23" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Singapore
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="27" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Thailand
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="28" />
+          <input type="hidden" name="redirect_to" value="/support" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Vietnam
+          </button>
+        </form>
+
+        <hr />
+        <div
+          class="px-2 mb-1 text-muted small fw-semibold text-uppercase"
+          style="letter-spacing: 0.08em"
+        >
+          More from TP
+        </div>
+        <div class="more-from-tp-mobile">
+          <a
+            class="more-from-tp-mobile-item"
+            href="https://topherprofilestp.com"
+            target="_blank"
+            rel="noopener"
+          >
+            <span class="more-from-tp-mobile-icon"
+              ><i class="bi bi-person-badge"></i
+            ></span>
+            <span class="more-from-tp-mobile-copy">
+              <span class="more-from-tp-mobile-label">Buy account</span>
+              <span class="more-from-tp-mobile-desc"
+                >Get an account at Topher Profiles TP</span
+              >
+            </span>
+            <i class="bi bi-arrow-up-right more-from-tp-mobile-arrow"></i>
+          </a>
+          <a
+            class="more-from-tp-mobile-item"
+            href="https://mytpsms.com"
+            target="_blank"
+            rel="noopener"
+          >
+            <span class="more-from-tp-mobile-icon"
+              ><i class="bi bi-chat-dots"></i
+            ></span>
+            <span class="more-from-tp-mobile-copy">
+              <span class="more-from-tp-mobile-label">Buy number</span>
+              <span class="more-from-tp-mobile-desc"
+                >Virtual SMS numbers for OTP</span
+              >
+            </span>
+            <i class="bi bi-arrow-up-right more-from-tp-mobile-arrow"></i>
+          </a>
+          <a
+            class="more-from-tp-mobile-item"
+            href="https://mytpboost.com"
+            target="_blank"
+            rel="noopener"
+          >
+            <span class="more-from-tp-mobile-icon"
+              ><i class="bi bi-graph-up-arrow"></i
+            ></span>
+            <span class="more-from-tp-mobile-copy">
+              <span class="more-from-tp-mobile-label">Boost engagement</span>
+              <span class="more-from-tp-mobile-desc"
+                >Grow visibility with MyTPBoost</span
+              >
+            </span>
+            <i class="bi bi-arrow-up-right more-from-tp-mobile-arrow"></i>
+          </a>
+        </div>
+
+        <hr />
+        <a class="nav-link" href="login.html"
+          ><i class="bi bi-box-arrow-in-right"></i> Login</a
+        >
+        <a class="nav-link" href="register.html"
+          ><i class="bi bi-person-plus"></i> Register</a
+        >
+      </div>
+    </div>
+
+    <main class="py-4">
+      <div class="container">
+        <div class="card border-0 shadow-sm">
+          <div class="card-body p-4 p-md-5 text-center">
+            <i
+              class="bi bi-file-earmark-text"
+              style="font-size: 2.5rem; color: var(--brand)"
+            ></i>
+            <h1 class="h3 mt-3 mb-3">Terms of Service</h1>
+            <!-- <p class="text-muted mb-0">
+              This page is a local placeholder for your Terms of Service.
+              Replace it with your actual terms once your legal copy is ready.
+            </p> -->
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container py-5">
+        <div class="row gy-4">
+          <div class="col-lg-4">
+            <a
+              href="index.html"
+              class="footer-logo-link d-inline-block mb-3"
+              aria-label="Wavygifts home"
+            >
+              <img
+                class="site-logo footer-brand-logo"
+                src="assets/brand/favicon.png"
+                alt="Wavygifts"
+              />
+            </a>
+            <p class="small mb-3">
+              Send flowers, cakes, teddy bears, frames, jewelry and more to your
+              loved ones delivered with love, anywhere in the world.
+            </p>
+            <a href="support.html" class="social-link" title="Chat with support"
+              ><i class="bi bi-chat-dots"></i
+            ></a>
+            <a
+              href="mailto:wavygifts247@gmail.com"
+              class="social-link"
+              title="Email us" id="footerEmailLink"
+              ><i class="bi bi-envelope"></i
+            ></a>
+            <a href="tel:09014940714" class="social-link" title="Call us" id="footerCallLink"
+              ><i class="bi bi-telephone"></i
+            ></a>
+          </div>
+          <div class="col-lg-4 col-sm-6">
+            <h6 class="mb-3">Quick Links</h6>
+            <ul class="list-unstyled small d-flex flex-column gap-2">
+              <li>
+                <a href="index.html"
+                  ><i class="bi bi-chevron-right small"></i> Home</a
+                >
+              </li>
+              <li>
+                <a href="products.html"
+                  ><i class="bi bi-chevron-right small"></i> Shop Gifts</a
+                >
+              </li>
+              <li>
+                <a href="dashboard.html"
+                  ><i class="bi bi-chevron-right small"></i> Dashboard</a
+                >
+              </li>
+              <li>
+                <a href="orders.html"
+                  ><i class="bi bi-chevron-right small"></i> My Orders</a
+                >
+              </li>
+              <li>
+                <a href="order-track.html"
+                  ><i class="bi bi-chevron-right small"></i> Track Order</a
+                >
+              </li>
+              <li>
+                <a href="terms.html"
+                  ><i class="bi bi-chevron-right small"></i> Terms of Service</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-4 col-sm-6">
+            <h6 class="mb-3">Support</h6>
+            <ul class="list-unstyled small d-flex flex-column gap-2">
+              <li>
+                <a href="support.html"
+                  ><i class="bi bi-chat-dots me-1"></i> Chat with support</a
+                >
+              </li>
+              <li>
+                <i class="bi bi-envelope me-1"></i> <span id="footerSupportEmailText">wavygifts247@gmail.com</span>
+              </li>
+              <li>
+                <i class="bi bi-telephone me-1"></i> <span id="footerSupportPhoneText">0901 494 0714, 0702 515
+                2383</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <hr class="border-secondary opacity-25" />
+        <p class="text-center small mb-0">
+          &copy; <span id="yearly"></span> Wavygifts. All rights reserved.
+        </p>
+        <p class="text-center small mb-0 dev-credit">
+          Developed by <span class="fw-semibold">TDG LABS</span> &middot; v2.0
+        </p>
+      </div>
+    </footer>
+    <button
+      type="button"
+      class="jojo-login-float"
+      data-bs-toggle="modal"
+      data-bs-target="#jojoLoginModal"
+      aria-label="Open customer support chat"
+    >
+      <i class="bi bi-chat-dots-fill"></i>
+    </button>
+    <div
+      class="modal fade"
+      id="jojoLoginModal"
+      tabindex="-1"
+      aria-labelledby="jojoLoginModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-sm">
+        <div class="modal-content jojo-login-modal">
+          <div class="modal-header border-0 pb-0">
+            <div class="jojo-login-icon">
+              <i class="bi bi-chat-heart-fill"></i>
+            </div>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body text-center px-4 pb-4">
+            <h5 class="modal-title mb-2" id="jojoLoginModalLabel">
+              Chat with us
+            </h5>
+            <p class="text-muted mb-4">
+              Sign in or create an account to start chatting
+            </p>
+            <div class="d-grid gap-2">
+              <a href="login.html" class="btn btn-primary btn-pill"
+                ><i class="bi bi-box-arrow-in-right"></i> Sign in</a
+              >
+              <a href="register.html" class="btn btn-outline-primary btn-pill"
+                ><i class="bi bi-person-plus"></i> Create account</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="confirmDialog"
+      tabindex="-1"
+      aria-labelledby="confirmDialogTitle"
+      aria-describedby="confirmDialogMessage"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-sm">
+        <div class="modal-content confirm-dialog-content">
+          <div class="modal-body text-center p-4">
+            <div class="confirm-dialog-icon" id="confirmDialogIcon">
+              <i class="bi bi-exclamation-triangle-fill"></i>
+            </div>
+            <h5 class="mt-3 mb-2" id="confirmDialogTitle">Please confirm</h5>
+            <p class="text-muted mb-4" id="confirmDialogMessage">
+              Are you sure you want to continue?
+            </p>
+            <div class="d-grid d-sm-flex gap-2 justify-content-sm-center">
+              <button
+                type="button"
+                class="btn btn-light px-4 order-2 order-sm-1"
+                data-bs-dismiss="modal"
+              >
+                Go back
+              </button>
+              <button
+                type="button"
+                class="btn btn-danger px-4 order-1 order-sm-2"
+                id="confirmDialogAccept"
+              >
+                Confirm
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/custom-select.js?v=1788209364"></script>
+    <script src="assets/js/confirm-dialog.js?v=1787322568"></script>
+    <script src="assets/js/store-app.js"></script>
+
+    <script>
+      const yearly = document.getElementById("yearly");
+      const date = new Date();
+
+      const year = date.getFullYear();
+
+      yearly.innerHTML = year;
+    </script>
+  </body>
+</html>

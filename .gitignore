@@ -1,0 +1,9 @@
+node_modules/
+.env
+npm-debug.log
+*.log
+.DS_Store
+
+# Product / review images now live on Cloudinary. Keep the folders (and the
+# original images, until you've run `npm run migrate:images`) out of Git only
+# once the migration is done -- see CLOUDINARY_SETUP.md.

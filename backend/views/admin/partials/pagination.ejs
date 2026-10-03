@@ -1,0 +1,17 @@
+<% if (typeof meta !== 'undefined' && meta.pages > 1) { %>
+<nav class="mt-3">
+  <ul class="pagination pagination-sm mb-0">
+    <li class="page-item <%= meta.page <= 1 ? 'disabled' : '' %>">
+      <a class="page-link" href="?<%= qs({page: meta.page - 1}) %>">Prev</a>
+    </li>
+    <% for (let p = 1; p <= meta.pages; p++) { %>
+    <li class="page-item <%= p === meta.page ? 'active' : '' %>">
+      <a class="page-link" href="?<%= qs({page: p}) %>"><%= p %></a>
+    </li>
+    <% } %>
+    <li class="page-item <%= meta.page >= meta.pages ? 'disabled' : '' %>">
+      <a class="page-link" href="?<%= qs({page: meta.page + 1}) %>">Next</a>
+    </li>
+  </ul>
+</nav>
+<% } %>

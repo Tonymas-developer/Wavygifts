@@ -1,0 +1,8 @@
+[
+  { "name": "Flowers", "slug": "flowers", "icon": "bi-flower1", "sortOrder": 1 },
+  { "name": "Teddy Bears & Plush", "slug": "teddy-bears-plush", "icon": "bi-emoji-smile", "sortOrder": 2 },
+  { "name": "Customized", "slug": "customized", "icon": "bi-magic", "sortOrder": 3 },
+  { "name": "Jewelry", "slug": "jewelry", "icon": "bi-gem", "sortOrder": 4 },
+  { "name": "Eatables", "slug": "eatables", "icon": "bi-cup-hot", "sortOrder": 5 },
+  { "name": "Card/Letter", "slug": "card-letter", "icon": "bi-envelope-heart", "sortOrder": 6 }
+]

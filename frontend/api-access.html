@@ -1,0 +1,2016 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ec4899" />
+    <title>API Documentation | Wavygifts</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/brand/logo.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="assets/brand/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="assets/css/style.css?v=1789496163" rel="stylesheet" />
+  </head>
+
+  <body>
+    <nav class="navbar main-navbar sticky-top">
+      <div class="container">
+        <button
+          class="nav-icon-btn d-lg-none"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#mobileMenu"
+          aria-label="Open menu"
+        >
+          <i class="bi bi-list"></i>
+        </button>
+
+        <a class="navbar-brand" href="index.html">
+          <img
+            class="site-logo site-logo-header"
+            src="assets/brand/favicon.png"
+            alt="Wavygifts"
+          />
+        </a>
+
+        <ul
+          class="nav nav-links-desktop d-none d-lg-flex align-items-center mb-0"
+        >
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="products.html">Shop Gifts</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="support.html">Support</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle"
+              href="#"
+              id="countryDropdown"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              <i class="bi bi-geo-alt-fill"></i>
+              Vietnam
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="countryDropdown">
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="6" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">
+                    United States
+                  </button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="10" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Canada</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="13" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Germany</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="5" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">
+                    United Kingdom
+                  </button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="7" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Australia</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="12" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">France</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="26" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">
+                    Switzerland
+                  </button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="14" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Italy</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="24" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Spain</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="8" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Belgium</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="21" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Poland</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="41" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Austria</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="15" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Japan</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="16" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Malaysia</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="17" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Mexico</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="18" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">
+                    Netherlands
+                  </button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="25" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Sweden</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="40" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Ireland</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="38" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Nigeria</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="9" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Brazil</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="11" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">China</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="19" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">
+                    New Zealand
+                  </button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="20" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Norway</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="22" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Portugal</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="23" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Singapore</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="27" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item">Thailand</button>
+                </form>
+              </li>
+              <li>
+                <form method="POST" action="/set-country" class="m-0">
+                  <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+                  />
+                  <input type="hidden" name="country_id" value="28" />
+                  <input type="hidden" name="redirect_to" value="/api-access" />
+                  <button type="submit" class="dropdown-item active">
+                    Vietnam
+                  </button>
+                </form>
+              </li>
+            </ul>
+          </li>
+        </ul>
+
+        <div class="navbar-end-actions d-flex align-items-center gap-2">
+          <div class="dropdown more-from-tp-dropdown">
+            <button
+              class="nav-icon-btn nav-icon-btn-more dropdown-toggle"
+              type="button"
+              id="moreFromTpDropdown"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+              aria-label="More from TP"
+            >
+              <i class="bi bi-stars"></i>
+            </button>
+            <div
+              class="dropdown-menu dropdown-menu-end more-from-tp-menu"
+              aria-labelledby="moreFromTpDropdown"
+            >
+              <div class="more-from-tp-header">
+                <span class="more-from-tp-kicker">More from TP</span>
+                <h2 class="more-from-tp-title">Explore the TP network</h2>
+              </div>
+              <a
+                class="more-from-tp-item"
+                href="https://topherprofilestp.com"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="more-from-tp-icon"
+                  ><i class="bi bi-person-badge"></i
+                ></span>
+                <span class="more-from-tp-copy">
+                  <span class="more-from-tp-label">Buy account</span>
+                  <span class="more-from-tp-desc"
+                    >Get an account at Topher Profiles TP</span
+                  >
+                </span>
+                <i class="bi bi-arrow-up-right more-from-tp-arrow"></i>
+              </a>
+              <a
+                class="more-from-tp-item"
+                href="https://mytpsms.com"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="more-from-tp-icon"
+                  ><i class="bi bi-chat-dots"></i
+                ></span>
+                <span class="more-from-tp-copy">
+                  <span class="more-from-tp-label">Buy number</span>
+                  <span class="more-from-tp-desc"
+                    >Virtual SMS numbers for OTP</span
+                  >
+                </span>
+                <i class="bi bi-arrow-up-right more-from-tp-arrow"></i>
+              </a>
+              <a
+                class="more-from-tp-item"
+                href="https://mytpboost.com"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="more-from-tp-icon"
+                  ><i class="bi bi-graph-up-arrow"></i
+                ></span>
+                <span class="more-from-tp-copy">
+                  <span class="more-from-tp-label">Boost engagement</span>
+                  <span class="more-from-tp-desc"
+                    >Grow visibility with MyTPBoost</span
+                  >
+                </span>
+                <i class="bi bi-arrow-up-right more-from-tp-arrow"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="dropdown">
+            <a
+              class="nav-icon-btn"
+              href="#"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+              aria-label="Account"
+            >
+              <i class="bi bi-person"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li>
+                <a class="dropdown-item" href="dashboard.html"
+                  ><i class="bi bi-speedometer2 me-2"></i>Dashboard</a
+                >
+              </li>
+              <li>
+                <a class="dropdown-item" href="orders.html"
+                  ><i class="bi bi-receipt me-2"></i>My Orders</a
+                >
+              </li>
+              <li>
+                <a class="dropdown-item" href="addresses.html"
+                  ><i class="bi bi-geo-alt me-2"></i>My Addresses</a
+                >
+              </li>
+              <li>
+                <a class="dropdown-item" href="profile.html"
+                  ><i class="bi bi-person me-2"></i>Profile</a
+                >
+              </li>
+              <li>
+                <a class="dropdown-item" href="api-access.html"
+                  ><i class="bi bi-key me-2"></i>API Access</a
+                >
+              </li>
+              <li>
+                <hr class="dropdown-divider" />
+              </li>
+              <li>
+                <a
+                  class="dropdown-item text-danger"
+                  href="/logout"
+                  data-confirm="Log out of your account on this device?"
+                  data-confirm-title="Log out"
+                  data-confirm-label="Log out"
+                  data-confirm-variant="primary"
+                  data-confirm-icon="bi-box-arrow-right"
+                  ><i class="bi bi-box-arrow-right me-2"></i>Logout</a
+                >
+              </li>
+            </ul>
+          </div>
+          <a
+            class="nav-icon-btn nav-icon-btn-dark position-relative"
+            href="cart.html"
+            aria-label="Cart"
+          >
+            <i class="bi bi-bag"></i>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <div
+      class="offcanvas offcanvas-start offcanvas-mobile-menu"
+      tabindex="-1"
+      id="mobileMenu"
+    >
+      <div class="offcanvas-header">
+        <a class="navbar-brand" href="index.html">
+          <img
+            class="site-logo site-logo-header"
+            src="assets/brand/favicon.png"
+            alt="Wavygifts"
+          />
+        </a>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="offcanvas-body d-flex flex-column">
+        <a class="nav-link" href="index.html"
+          ><i class="bi bi-house"></i> Home</a
+        >
+        <a class="nav-link" href="products.html"
+          ><i class="bi bi-shop"></i> Shop Gifts</a
+        >
+        <a class="nav-link" href="support.html"
+          ><i class="bi bi-chat-dots"></i> Support</a
+        >
+        <a class="nav-link" href="cart.html"><i class="bi bi-bag"></i> Cart</a>
+
+        <hr />
+        <div
+          class="px-2 mb-1 text-muted small fw-semibold text-uppercase"
+          style="letter-spacing: 0.08em"
+        >
+          Delivering To
+        </div>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="6" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> United States
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="10" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Canada
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="13" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Germany
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="5" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> United Kingdom
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="7" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Australia
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="12" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> France
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="26" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Switzerland
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="14" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Italy
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="24" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Spain
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="8" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Belgium
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="21" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Poland
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="41" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Austria
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="15" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Japan
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="16" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Malaysia
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="17" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Mexico
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="18" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Netherlands
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="25" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Sweden
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="40" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Ireland
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="38" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Nigeria
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="9" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Brazil
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="11" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> China
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="19" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> New Zealand
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="20" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Norway
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="22" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Portugal
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="23" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Singapore
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="27" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent"
+          >
+            <i class="bi bi-geo-alt"></i> Thailand
+          </button>
+        </form>
+        <form method="POST" action="/set-country" class="m-0">
+          <input
+            type="hidden"
+            name="csrf_token"
+            value="10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5"
+          />
+          <input type="hidden" name="country_id" value="28" />
+          <input type="hidden" name="redirect_to" value="/api-access" />
+          <button
+            type="submit"
+            class="nav-link w-100 text-start border-0 bg-transparent active"
+          >
+            <i class="bi bi-geo-alt"></i> Vietnam
+          </button>
+        </form>
+
+        <hr />
+        <div
+          class="px-2 mb-1 text-muted small fw-semibold text-uppercase"
+          style="letter-spacing: 0.08em"
+        >
+          More from TP
+        </div>
+        <div class="more-from-tp-mobile">
+          <a
+            class="more-from-tp-mobile-item"
+            href="https://topherprofilestp.com"
+            target="_blank"
+            rel="noopener"
+          >
+            <span class="more-from-tp-mobile-icon"
+              ><i class="bi bi-person-badge"></i
+            ></span>
+            <span class="more-from-tp-mobile-copy">
+              <span class="more-from-tp-mobile-label">Buy account</span>
+              <span class="more-from-tp-mobile-desc"
+                >Get an account at Topher Profiles TP</span
+              >
+            </span>
+            <i class="bi bi-arrow-up-right more-from-tp-mobile-arrow"></i>
+          </a>
+          <a
+            class="more-from-tp-mobile-item"
+            href="https://mytpsms.com"
+            target="_blank"
+            rel="noopener"
+          >
+            <span class="more-from-tp-mobile-icon"
+              ><i class="bi bi-chat-dots"></i
+            ></span>
+            <span class="more-from-tp-mobile-copy">
+              <span class="more-from-tp-mobile-label">Buy number</span>
+              <span class="more-from-tp-mobile-desc"
+                >Virtual SMS numbers for OTP</span
+              >
+            </span>
+            <i class="bi bi-arrow-up-right more-from-tp-mobile-arrow"></i>
+          </a>
+          <a
+            class="more-from-tp-mobile-item"
+            href="https://mytpboost.com"
+            target="_blank"
+            rel="noopener"
+          >
+            <span class="more-from-tp-mobile-icon"
+              ><i class="bi bi-graph-up-arrow"></i
+            ></span>
+            <span class="more-from-tp-mobile-copy">
+              <span class="more-from-tp-mobile-label">Boost engagement</span>
+              <span class="more-from-tp-mobile-desc"
+                >Grow visibility with MyTPBoost</span
+              >
+            </span>
+            <i class="bi bi-arrow-up-right more-from-tp-mobile-arrow"></i>
+          </a>
+        </div>
+
+        <hr />
+        <a class="nav-link" href="dashboard.html"
+          ><i class="bi bi-speedometer2"></i> Dashboard</a
+        >
+        <a class="nav-link" href="orders.html"
+          ><i class="bi bi-receipt"></i> My Orders</a
+        >
+        <a class="nav-link" href="addresses.html"
+          ><i class="bi bi-geo-alt"></i> My Addresses</a
+        >
+        <a class="nav-link" href="profile.html"
+          ><i class="bi bi-person"></i> Profile</a
+        >
+        <a class="nav-link" href="api-access.html"
+          ><i class="bi bi-key"></i> API Access</a
+        >
+        <a
+          class="nav-link text-danger"
+          href="/logout"
+          data-confirm="Log out of your account on this device?"
+          data-confirm-title="Log out"
+          data-confirm-label="Log out"
+          data-confirm-variant="primary"
+          data-confirm-icon="bi-box-arrow-right"
+          ><i class="bi bi-box-arrow-right"></i> Logout</a
+        >
+      </div>
+    </div>
+
+    <main class="py-4">
+      <div class="container">
+        <div class="api-docs">
+          <div
+            class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4"
+          >
+            <div>
+              <h3 class="mb-1"><i class="bi bi-braces"></i> Developer API</h3>
+              <p class="text-muted mb-0">
+                A complete guide to products, prices, and customer orders.
+              </p>
+            </div>
+            <a href="dashboard.html" class="btn btn-outline-secondary btn-sm"
+              >Back to Dashboard</a
+            >
+          </div>
+
+          <div class="alert alert-primary">
+            <strong>First time using an API?</strong> Copy your key, try Quick
+            Start, then use the built-in tester. No SDK is required.
+          </div>
+
+          <div class="row g-4">
+            <aside class="col-lg-3">
+              <div class="card sticky-links">
+                <div class="card-header fw-semibold">Contents</div>
+                <div class="list-group list-group-flush small">
+                  <a
+                    class="list-group-item list-group-item-action"
+                    href="#credentials"
+                    >Credentials</a
+                  >
+                  <a
+                    class="list-group-item list-group-item-action"
+                    href="#quick-start"
+                    >Quick Start</a
+                  >
+                  <a
+                    class="list-group-item list-group-item-action"
+                    href="#tester"
+                    >API tester</a
+                  >
+                  <a
+                    class="list-group-item list-group-item-action"
+                    href="#endpoints"
+                    >Endpoints</a
+                  >
+                  <a
+                    class="list-group-item list-group-item-action"
+                    href="#responses"
+                    >Responses and errors</a
+                  >
+                  <a
+                    class="list-group-item list-group-item-action"
+                    href="#workflows"
+                    >Workflows</a
+                  >
+                  <a
+                    class="list-group-item list-group-item-action"
+                    href="#security"
+                    >Security</a
+                  >
+                </div>
+              </div>
+            </aside>
+
+            <div class="col-lg-9">
+              <section id="credentials" class="card mb-4">
+                <div class="card-header fw-semibold">1. Credentials</div>
+                <div class="card-body">
+                  <label class="form-label fw-semibold"
+                    >Your private API key</label
+                  >
+                  <div class="input-group mb-2">
+                    <input
+                      id="apiKey"
+                      class="form-control font-monospace"
+                      value="tpgifts_fa30d33d16aec2a754289a53126f0641705f14fef27610cf"
+                      readonly
+                    /><button
+                      id="copyApiKey"
+                      class="btn btn-outline-primary"
+                      type="button"
+                    >
+                      <i class="bi bi-clipboard"></i> Copy
+                    </button>
+                    <button
+                      id="regenerateApiKey"
+                      class="btn btn-outline-danger"
+                      type="button"
+                    >
+                      <i class="bi bi-arrow-repeat"></i> Regenerate
+                    </button>
+                  </div>
+                  <p class="form-text">
+                    Treat this like a password. Regenerating immediately
+                    invalidates the old key.
+                  </p>
+                  <label class="form-label fw-semibold">Base URL</label
+                  ><input
+                    class="form-control font-monospace"
+                    value="/api/v1"
+                    readonly
+                  />
+                </div>
+              </section>
+
+              <section id="quick-start" class="card mb-4">
+                <div class="card-header fw-semibold">2. Quick Start</div>
+                <div class="card-body">
+                  <ol>
+                    <li>Build a URL using the base URL and endpoint.</li>
+                    <li>Send your key in the <code>X-API-KEY</code> header.</li>
+                    <li>Parse the JSON response and check the HTTP status.</li>
+                  </ol>
+                  <h6>cURL</h6>
+                  <pre
+                    class="bg-body-tertiary rounded p-3 mb-3"
+                  ><code>curl "/api/v1/products?limit=10" \
+  -H "X-API-KEY: YOUR_API_KEY"</code></pre>
+                  <h6>JavaScript</h6>
+                  <pre
+                    class="bg-body-tertiary rounded p-3 mb-3"
+                  ><code>const response = await fetch("/api/v1/products?limit=10", {
+  headers: { "X-API-KEY": "YOUR_API_KEY" }
+});
+const data = await response.json();
+if (!response.ok) throw new Error(data.message);
+console.log(data.products);</code></pre>
+                  <h6>PHP</h6>
+                  <pre class="bg-body-tertiary rounded p-3"><code>&lt;?php
+$ch = curl_init("/api/v1/products?limit=10");
+curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER =&gt; true,
+    CURLOPT_HTTPHEADER =&gt; ["X-API-KEY: YOUR_API_KEY"]]);
+$data = json_decode(curl_exec($ch), true);
+curl_close($ch);</code></pre>
+                </div>
+              </section>
+
+              <section id="tester" class="card mb-4 border-primary">
+                <div class="card-header fw-semibold text-bg-primary">
+                  <i class="bi bi-play-circle"></i> 3. Test the API here
+                </div>
+                <div class="card-body">
+                  <p class="text-muted">
+                    Your key is sent privately in the header, never in the URL.
+                  </p>
+                  <div class="row g-3">
+                    <div class="col-md-5">
+                      <label class="form-label">Endpoint</label
+                      ><select id="apiTestEndpoint" class="form-select">
+                        <option value="/account">Account</option>
+                        <option value="/products" selected>Products</option>
+                        <option value="/price">Price</option>
+                        <option value="/product">Product details</option>
+                        <option value="/orders">Orders</option>
+                        <option value="/order">Order details</option>
+                      </select>
+                    </div>
+                    <div class="col-md-7">
+                      <label class="form-label"
+                        >Query parameters
+                        <span class="text-muted">(without ?)</span></label
+                      ><input
+                        id="apiTestQuery"
+                        class="form-control font-monospace"
+                        value="limit=3"
+                        placeholder="slug=rose-flower-bouquet&amp;country=US"
+                      />
+                    </div>
+                  </div>
+                  <div class="d-flex align-items-center gap-2 mt-3">
+                    <button
+                      id="runApiTest"
+                      class="btn btn-primary"
+                      type="button"
+                    >
+                      <i class="bi bi-play-fill"></i> Send GET request</button
+                    ><span id="apiTestStatus" class="small text-muted"
+                      >Ready</span
+                    >
+                  </div>
+                  <pre
+                    id="apiTestResponse"
+                    class="response-box bg-dark text-light rounded p-3 mt-3"
+                  ><code>Choose an endpoint and send a request.</code></pre>
+                </div>
+              </section>
+
+              <section id="endpoints" class="mb-4">
+                <h4 class="mb-3">4. Endpoint reference</h4>
+                <div class="accordion" id="apiEndpoints">
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#endpoint-account"
+                      >
+                        <span class="badge text-bg-success me-2">GET</span
+                        ><code>/account</code>
+                      </button>
+                    </h2>
+                    <div
+                      id="endpoint-account"
+                      class="accordion-collapse collapse show"
+                      data-bs-parent="#apiEndpoints"
+                    >
+                      <div class="accordion-body">
+                        <p>Confirm the account that owns the API key.</p>
+                        <div class="table-responsive">
+                          <table class="table table-sm align-middle">
+                            <thead>
+                              <tr>
+                                <th>Parameter</th>
+                                <th>Default</th>
+                                <th>Description</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td><code>None</code></td>
+                                <td>—</td>
+                                <td>No parameters.</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                        <p class="small text-muted">
+                          Returns:
+                          <code>account: id, name, email, created_at</code>
+                        </p>
+                        <pre
+                          class="bg-body-tertiary rounded p-3"
+                        ><code>curl "/api/v1/account" \
+  -H "X-API-KEY: YOUR_API_KEY"</code></pre>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#endpoint-products"
+                      >
+                        <span class="badge text-bg-success me-2">GET</span
+                        ><code>/products</code>
+                      </button>
+                    </h2>
+                    <div
+                      id="endpoint-products"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#apiEndpoints"
+                    >
+                      <div class="accordion-body">
+                        <p>List active products and NGN base prices.</p>
+                        <div class="table-responsive">
+                          <table class="table table-sm align-middle">
+                            <thead>
+                              <tr>
+                                <th>Parameter</th>
+                                <th>Default</th>
+                                <th>Description</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td><code>page</code></td>
+                                <td>1</td>
+                                <td>Page number, starting at 1.</td>
+                              </tr>
+                              <tr>
+                                <td><code>limit</code></td>
+                                <td>20</td>
+                                <td>Items per page (1–100).</td>
+                              </tr>
+                              <tr>
+                                <td><code>category</code></td>
+                                <td>—</td>
+                                <td>Category slug, such as flowers.</td>
+                              </tr>
+                              <tr>
+                                <td><code>country</code></td>
+                                <td>—</td>
+                                <td>Two-letter delivery country code.</td>
+                              </tr>
+                              <tr>
+                                <td><code>search</code></td>
+                                <td>—</td>
+                                <td>Search names and descriptions.</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                        <p class="small text-muted">
+                          Returns: <code>products[] and pagination</code>
+                        </p>
+                        <pre
+                          class="bg-body-tertiary rounded p-3"
+                        ><code>curl "/api/v1/products?category=flowers&amp;country=US&amp;limit=10" \
+  -H "X-API-KEY: YOUR_API_KEY"</code></pre>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#endpoint-price"
+                      >
+                        <span class="badge text-bg-success me-2">GET</span
+                        ><code>/price</code>
+                      </button>
+                    </h2>
+                    <div
+                      id="endpoint-price"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#apiEndpoints"
+                    >
+                      <div class="accordion-body">
+                        <p>
+                          Get one current price, currency conversion, and
+                          availability.
+                        </p>
+                        <div class="table-responsive">
+                          <table class="table table-sm align-middle">
+                            <thead>
+                              <tr>
+                                <th>Parameter</th>
+                                <th>Default</th>
+                                <th>Description</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td><code>id</code></td>
+                                <td>—</td>
+                                <td>Product ID; supply id or slug.</td>
+                              </tr>
+                              <tr>
+                                <td><code>slug</code></td>
+                                <td>—</td>
+                                <td>Product slug; supply slug or id.</td>
+                              </tr>
+                              <tr>
+                                <td><code>country</code></td>
+                                <td>—</td>
+                                <td>Optional delivery-country code.</td>
+                              </tr>
+                              <tr>
+                                <td><code>billing_country</code></td>
+                                <td>account setting</td>
+                                <td>Optional supported billing-region code.</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                        <p class="small text-muted">
+                          Returns:
+                          <code
+                            >price, currency, formatted, base_price, available,
+                            delivery_type</code
+                          >
+                        </p>
+                        <pre
+                          class="bg-body-tertiary rounded p-3"
+                        ><code>curl "/api/v1/price?slug=rose-flower-bouquet&amp;country=US" \
+  -H "X-API-KEY: YOUR_API_KEY"</code></pre>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#endpoint-product"
+                      >
+                        <span class="badge text-bg-success me-2">GET</span
+                        ><code>/product</code>
+                      </button>
+                    </h2>
+                    <div
+                      id="endpoint-product"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#apiEndpoints"
+                    >
+                      <div class="accordion-body">
+                        <p>Get one active product and its gallery.</p>
+                        <div class="table-responsive">
+                          <table class="table table-sm align-middle">
+                            <thead>
+                              <tr>
+                                <th>Parameter</th>
+                                <th>Default</th>
+                                <th>Description</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td><code>id</code></td>
+                                <td>—</td>
+                                <td>Product ID; supply id or slug.</td>
+                              </tr>
+                              <tr>
+                                <td><code>slug</code></td>
+                                <td>—</td>
+                                <td>Product slug; supply slug or id.</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                        <p class="small text-muted">
+                          Returns: <code>product object and gallery[]</code>
+                        </p>
+                        <pre
+                          class="bg-body-tertiary rounded p-3"
+                        ><code>curl "/api/v1/product?slug=rose-flower-bouquet" \
+  -H "X-API-KEY: YOUR_API_KEY"</code></pre>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#endpoint-orders"
+                      >
+                        <span class="badge text-bg-success me-2">GET</span
+                        ><code>/orders</code>
+                      </button>
+                    </h2>
+                    <div
+                      id="endpoint-orders"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#apiEndpoints"
+                    >
+                      <div class="accordion-body">
+                        <p>List only the API-key customer’s orders.</p>
+                        <div class="table-responsive">
+                          <table class="table table-sm align-middle">
+                            <thead>
+                              <tr>
+                                <th>Parameter</th>
+                                <th>Default</th>
+                                <th>Description</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td><code>page</code></td>
+                                <td>1</td>
+                                <td>Page number, starting at 1.</td>
+                              </tr>
+                              <tr>
+                                <td><code>limit</code></td>
+                                <td>20</td>
+                                <td>Orders per page (1–100).</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                        <p class="small text-muted">
+                          Returns: <code>orders[] and pagination</code>
+                        </p>
+                        <pre
+                          class="bg-body-tertiary rounded p-3"
+                        ><code>curl "/api/v1/orders?limit=20" \
+  -H "X-API-KEY: YOUR_API_KEY"</code></pre>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#endpoint-order"
+                      >
+                        <span class="badge text-bg-success me-2">GET</span
+                        ><code>/order</code>
+                      </button>
+                    </h2>
+                    <div
+                      id="endpoint-order"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#apiEndpoints"
+                    >
+                      <div class="accordion-body">
+                        <p>Get one owned order and its line items.</p>
+                        <div class="table-responsive">
+                          <table class="table table-sm align-middle">
+                            <thead>
+                              <tr>
+                                <th>Parameter</th>
+                                <th>Default</th>
+                                <th>Description</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td><code>reference</code></td>
+                                <td>required</td>
+                                <td>
+                                  Public order reference, such as
+                                  TPG-20260821-ABC123.
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                        <p class="small text-muted">
+                          Returns:
+                          <code>order object with items[] and options[]</code>
+                        </p>
+                        <pre
+                          class="bg-body-tertiary rounded p-3"
+                        ><code>curl "/api/v1/order?reference=YOUR_ORDER_REFERENCE" \
+  -H "X-API-KEY: YOUR_API_KEY"</code></pre>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <section id="responses" class="card mb-4">
+                <div class="card-header fw-semibold">
+                  5. Responses, pagination, and errors
+                </div>
+                <div class="card-body">
+                  <p>
+                    A successful response contains <code>"success": true</code>.
+                    Lists also include pagination:
+                  </p>
+                  <pre class="bg-body-tertiary rounded p-3 mb-3"><code>{
+  "success": true,
+  "products": [],
+  "pagination": { "page": 1, "limit": 20, "total": 0, "total_pages": 1 }
+}</code></pre>
+                  <p>
+                    An error contains <code>"success": false</code> and a
+                    human-readable <code>message</code>.
+                  </p>
+                  <div class="table-responsive">
+                    <table class="table table-sm mb-0">
+                      <thead>
+                        <tr>
+                          <th>Status</th>
+                          <th>Meaning</th>
+                          <th>Action</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td><code>200</code></td>
+                          <td>Success</td>
+                          <td>Read the returned data.</td>
+                        </tr>
+                        <tr>
+                          <td><code>401</code></td>
+                          <td>Missing/invalid key or suspended account</td>
+                          <td>Check <code>X-API-KEY</code>.</td>
+                        </tr>
+                        <tr>
+                          <td><code>404</code></td>
+                          <td>Not found or order not owned by this key</td>
+                          <td>Check the identifier.</td>
+                        </tr>
+                        <tr>
+                          <td><code>405</code></td>
+                          <td>Wrong method</td>
+                          <td>Use GET.</td>
+                        </tr>
+                        <tr>
+                          <td><code>422</code></td>
+                          <td>Missing or invalid parameter</td>
+                          <td>
+                            Correct the request using <code>message</code>.
+                          </td>
+                        </tr>
+                        <tr>
+                          <td><code>500</code></td>
+                          <td>Server error</td>
+                          <td>Retry later or contact support.</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </section>
+
+              <section id="workflows" class="card mb-4">
+                <div class="card-header fw-semibold">6. Common workflows</div>
+                <div class="card-body">
+                  <h6>Catalogue</h6>
+                  <p>
+                    Call <code>/products</code>. Continue requesting pages while
+                    <code>page &lt; total_pages</code>.
+                  </p>
+                  <h6>Final price and availability</h6>
+                  <p>
+                    Call <code>/price</code> immediately before displaying a
+                    quote. If you supplied <code>country</code>, check
+                    <code>available</code>.
+                  </p>
+                  <h6>My Orders</h6>
+                  <p>
+                    Call <code>/orders</code> for the list, then
+                    <code>/order?reference=...</code> for details. Ownership is
+                    enforced by the API key.
+                  </p>
+                  <h6>Currency</h6>
+                  <p class="mb-0">
+                    Product lists show the NGN base price.
+                    <code>/price</code> provides converted <code>price</code>,
+                    <code>currency</code>, and <code>formatted</code>. Existing
+                    orders keep the currency originally charged.
+                  </p>
+                </div>
+              </section>
+
+              <section id="security" class="card mb-4">
+                <div class="card-header fw-semibold">7. Security checklist</div>
+                <div class="card-body">
+                  <ul class="mb-0">
+                    <li>Use HTTPS in production.</li>
+                    <li>
+                      Keep the key server-side; never commit it to Git or expose
+                      it in public frontend code.
+                    </li>
+                    <li>
+                      Prefer the header. Keys in URLs can leak into logs and
+                      browser history.
+                    </li>
+                    <li>Regenerate immediately if a key may have leaked.</li>
+                    <li>
+                      Order endpoints accept no user ID or email; the API key
+                      alone determines ownership.
+                    </li>
+                    <li>Passwords and gateway payloads are never returned.</li>
+                  </ul>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+
+        <script>
+          (() => {
+            const field = document.getElementById("apiKey");
+            // The key shown in markup is just a placeholder so the page
+            // has something to display before JS runs — always replace
+            // it with the actual logged-in user's real key on load.
+            fetch("/store/me")
+              .then((r) => r.json())
+              .then((data) => {
+                if (data.success && data.apiKey) field.value = data.apiKey;
+              })
+              .catch(() => {});
+            document
+              .getElementById("copyApiKey")
+              .addEventListener("click", async (e) => {
+                await navigator.clipboard.writeText(field.value);
+                const b = e.currentTarget,
+                  o = b.innerHTML;
+                b.innerHTML = '<i class="bi bi-check2"></i> Copied';
+                setTimeout(() => (b.innerHTML = o), 1500);
+              });
+            document
+              .getElementById("regenerateApiKey")
+              .addEventListener("click", async () => {
+                if (
+                  !(await window.modernConfirm(
+                    "The current key will stop working immediately. Applications using it will lose access.",
+                    {
+                      title: "Regenerate API key",
+                      confirmLabel: "Regenerate key",
+                      variant: "danger",
+                      icon: "bi-key-fill",
+                    },
+                  ))
+                )
+                  return;
+                const body = new URLSearchParams({
+                  csrf_token:
+                    "10d79e339f622bb3423f3c37e91a1f78f39ecdebb16272a45a41e319e06c80a5",
+                });
+                const response = await fetch("/ajax/regenerate-api-key.php", {
+                  method: "POST",
+                  body,
+                });
+                const data = await response.json();
+                if (!response.ok || !data.success) {
+                  status.textContent =
+                    data.message || "Unable to regenerate API key.";
+                  status.className = "small text-danger";
+                  return;
+                }
+                field.value = data.api_key;
+                status.textContent = "API key regenerated";
+                status.className = "small text-success";
+              });
+            const endpoint = document.getElementById("apiTestEndpoint"),
+              query = document.getElementById("apiTestQuery"),
+              status = document.getElementById("apiTestStatus"),
+              output = document.getElementById("apiTestResponse");
+            const allowed = new Set([
+              "/account",
+              "/products",
+              "/price",
+              "/product",
+              "/orders",
+              "/order",
+            ]);
+            const suggestions = {
+              "/account": "",
+              "/products": "limit=3",
+              "/price": "slug=rose-flower-bouquet&country=US",
+              "/product": "slug=rose-flower-bouquet",
+              "/orders": "limit=3",
+              "/order": "reference=YOUR_ORDER_REFERENCE",
+            };
+            endpoint.addEventListener(
+              "change",
+              () => (query.value = suggestions[endpoint.value] || ""),
+            );
+            document
+              .getElementById("runApiTest")
+              .addEventListener("click", async () => {
+                const path = endpoint.value;
+                if (!allowed.has(path)) return;
+                const params = query.value.trim().replace(/^\?/, "");
+                const url = "/api/v1" + path + (params ? "?" + params : "");
+                status.textContent = "Sending…";
+                output.textContent = "Loading…";
+                const started = performance.now();
+                try {
+                  const response = await fetch(url, {
+                    headers: {
+                      "X-API-KEY": field.value,
+                    },
+                  });
+                  const text = await response.text();
+                  let body;
+                  try {
+                    body = JSON.parse(text);
+                  } catch (_) {
+                    body = text;
+                  }
+                  output.textContent =
+                    typeof body === "string"
+                      ? body
+                      : JSON.stringify(body, null, 2);
+                  status.textContent = `HTTP ${response.status} · ${Math.round(performance.now() - started)} ms`;
+                  status.className =
+                    "small " + (response.ok ? "text-success" : "text-danger");
+                } catch (error) {
+                  output.textContent = error.message;
+                  status.textContent = "Request failed";
+                  status.className = "small text-danger";
+                }
+              });
+          })();
+        </script>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container py-5">
+        <div class="row gy-4">
+          <div class="col-lg-4">
+            <a
+              href="index.html"
+              class="footer-logo-link d-inline-block mb-3"
+              aria-label="Wavygifts home"
+            >
+              <img
+                class="site-logo footer-brand-logo"
+                src="assets/brand/favicon.png"
+                alt="Wavygifts"
+              />
+            </a>
+            <p class="small mb-3">
+              Send flowers, cakes, teddy bears, frames, jewelry and more to your
+              loved ones delivered with love, anywhere in the world.
+            </p>
+            <a href="support.html" class="social-link" title="Chat with support"
+              ><i class="bi bi-chat-dots"></i
+            ></a>
+            <a
+              href="mailto:wavygifts247@gmail.com"
+              class="social-link"
+              title="Email us" id="footerEmailLink"
+              ><i class="bi bi-envelope"></i
+            ></a>
+            <a href="tel:09014940714" class="social-link" title="Call us" id="footerCallLink"
+              ><i class="bi bi-telephone"></i
+            ></a>
+          </div>
+          <div class="col-lg-4 col-sm-6">
+            <h6 class="mb-3">Quick Links</h6>
+            <ul class="list-unstyled small d-flex flex-column gap-2">
+              <li>
+                <a href="index.html"
+                  ><i class="bi bi-chevron-right small"></i> Home</a
+                >
+              </li>
+              <li>
+                <a href="products.html"
+                  ><i class="bi bi-chevron-right small"></i> Shop Gifts</a
+                >
+              </li>
+              <li>
+                <a href="dashboard.html"
+                  ><i class="bi bi-chevron-right small"></i> Dashboard</a
+                >
+              </li>
+              <li>
+                <a href="orders.html"
+                  ><i class="bi bi-chevron-right small"></i> My Orders</a
+                >
+              </li>
+              <li>
+                <a href="order-track.html"
+                  ><i class="bi bi-chevron-right small"></i> Track Order</a
+                >
+              </li>
+              <li>
+                <a href="terms.html"
+                  ><i class="bi bi-chevron-right small"></i> Terms of Service</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-4 col-sm-6">
+            <h6 class="mb-3">Support</h6>
+            <ul class="list-unstyled small d-flex flex-column gap-2">
+              <li>
+                <a href="support.html"
+                  ><i class="bi bi-chat-dots me-1"></i> Chat with support</a
+                >
+              </li>
+              <li>
+                <i class="bi bi-envelope me-1"></i> <span id="footerSupportEmailText">wavygifts247@gmail.com</span>
+              </li>
+              <li>
+                <i class="bi bi-telephone me-1"></i> <span id="footerSupportPhoneText">0901 494 0714, 0702 515
+                2383</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <hr class="border-secondary opacity-25" />
+        <p class="text-center small mb-0">
+          &copy; <span id="yearly"></span> Wavygifts. All rights reserved.
+        </p>
+        <p class="text-center small mb-0 dev-credit">
+          Developed by <span class="fw-semibold">TDG LABS</span> &middot; v2.0
+        </p>
+      </div>
+    </footer>
+    <div
+      class="modal fade"
+      id="confirmDialog"
+      tabindex="-1"
+      aria-labelledby="confirmDialogTitle"
+      aria-describedby="confirmDialogMessage"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-sm">
+        <div class="modal-content confirm-dialog-content">
+          <div class="modal-body text-center p-4">
+            <div class="confirm-dialog-icon" id="confirmDialogIcon">
+              <i class="bi bi-exclamation-triangle-fill"></i>
+            </div>
+            <h5 class="mt-3 mb-2" id="confirmDialogTitle">Please confirm</h5>
+            <p class="text-muted mb-4" id="confirmDialogMessage">
+              Are you sure you want to continue?
+            </p>
+            <div class="d-grid d-sm-flex gap-2 justify-content-sm-center">
+              <button
+                type="button"
+                class="btn btn-light px-4 order-2 order-sm-1"
+                data-bs-dismiss="modal"
+              >
+                Go back
+              </button>
+              <button
+                type="button"
+                class="btn btn-danger px-4 order-1 order-sm-2"
+                id="confirmDialogAccept"
+              >
+                Confirm
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/custom-select.js?v=1788209364"></script>
+    <script src="assets/js/confirm-dialog.js?v=1787322568"></script>
+    <script src="assets/js/store-app.js"></script>
+    <script>
+      const yearly = document.getElementById("yearly");
+      const date = new Date();
+
+      const year = date.getFullYear();
+
+      yearly.innerHTML = year;
+    </script>
+  </body>
+</html>

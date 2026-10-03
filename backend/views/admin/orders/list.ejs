@@ -1,0 +1,38 @@
+<div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+  <form class="d-flex gap-2 flex-wrap" method="GET">
+    <input type="text" name="q" value="<%= filters.q || '' %>" class="form-control form-control-sm" placeholder="Search reference..." style="width:200px;">
+    <select name="status" class="form-select form-select-sm" style="width:170px;">
+      <option value="">All status</option>
+      <% ['processing','confirmed','shipped','out_for_delivery','delivered','cancelled'].forEach(function(s) { %>
+      <option value="<%= s %>" <%= filters.status === s ? 'selected' : '' %>><%= s.replace('_',' ') %></option>
+      <% }) %>
+    </select>
+    <button class="btn btn-sm btn-outline-secondary" type="submit">Filter</button>
+  </form>
+</div>
+
+<div class="admin-card">
+  <div class="table-responsive">
+    <table class="table align-middle mb-0">
+      <thead><tr><th>Reference</th><th>Customer</th><th>Items</th><th>Total</th><th>Payment</th><th>Status</th><th>Placed</th><th></th></tr></thead>
+      <tbody>
+        <% if (orders.length === 0) { %>
+        <tr><td colspan="8" class="text-center text-muted py-4">No orders found.</td></tr>
+        <% } %>
+        <% orders.forEach(function(o) { %>
+        <tr>
+          <td class="fw-semibold"><%= o.reference %></td>
+          <td class="small"><%= o.user ? o.user.name : (o.guestEmail || 'Guest') %></td>
+          <td class="small"><%= o.items.length %> item<%= o.items.length === 1 ? '' : 's' %></td>
+          <td>₦<%= o.total.toLocaleString('en-NG', {minimumFractionDigits:0}) %></td>
+          <td><span class="badge-status badge-<%= o.paymentStatus %>"><%= o.paymentStatus %></span></td>
+          <td><span class="badge-status badge-<%= o.status %>"><%= o.status.replace('_',' ') %></span></td>
+          <td class="small text-muted"><%= o.createdAt.toDateString() %></td>
+          <td><a href="/admin/orders/<%= o._id %>" class="btn btn-sm btn-outline-secondary">View</a></td>
+        </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </div>
+  <%- include('../partials/pagination') %>
+</div>

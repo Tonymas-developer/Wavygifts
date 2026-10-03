@@ -1,0 +1,29 @@
+<form class="d-flex gap-2 mb-3" method="GET">
+  <input type="text" name="q" value="<%= filters.q || '' %>" class="form-control form-control-sm" placeholder="Search name or email..." style="width:240px;">
+  <button class="btn btn-sm btn-outline-secondary" type="submit">Search</button>
+</form>
+
+<div class="admin-card">
+  <div class="table-responsive">
+    <table class="table align-middle mb-0">
+      <thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Cashback balance</th><th>Joined</th><th>Status</th><th></th></tr></thead>
+      <tbody>
+        <% if (customers.length === 0) { %>
+        <tr><td colspan="7" class="text-center text-muted py-4">No customers found.</td></tr>
+        <% } %>
+        <% customers.forEach(function(c) { %>
+        <tr>
+          <td class="fw-semibold"><%= c.name %></td>
+          <td class="small"><%= c.email %></td>
+          <td class="small"><%= c.phone || '—' %></td>
+          <td>₦<%= c.cashbackBalance.toLocaleString('en-NG', {minimumFractionDigits:0}) %></td>
+          <td class="small text-muted"><%= c.createdAt.toDateString() %></td>
+          <td><span class="badge-status badge-<%= c.status %>"><%= c.status %></span></td>
+          <td><a href="/admin/customers/<%= c._id %>" class="btn btn-sm btn-outline-secondary">View</a></td>
+        </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </div>
+  <%- include('../partials/pagination') %>
+</div>

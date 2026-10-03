@@ -1,0 +1,137 @@
+[
+  {
+    "id": 6,
+    "code": "US",
+    "name": "United States"
+  },
+  {
+    "id": 10,
+    "code": "CA",
+    "name": "Canada"
+  },
+  {
+    "id": 13,
+    "code": "DE",
+    "name": "Germany"
+  },
+  {
+    "id": 5,
+    "code": "GB",
+    "name": "United Kingdom"
+  },
+  {
+    "id": 7,
+    "code": "AU",
+    "name": "Australia"
+  },
+  {
+    "id": 12,
+    "code": "FR",
+    "name": "France"
+  },
+  {
+    "id": 26,
+    "code": "CH",
+    "name": "Switzerland"
+  },
+  {
+    "id": 14,
+    "code": "IT",
+    "name": "Italy"
+  },
+  {
+    "id": 24,
+    "code": "ES",
+    "name": "Spain"
+  },
+  {
+    "id": 8,
+    "code": "BE",
+    "name": "Belgium"
+  },
+  {
+    "id": 21,
+    "code": "PL",
+    "name": "Poland"
+  },
+  {
+    "id": 41,
+    "code": "AT",
+    "name": "Austria"
+  },
+  {
+    "id": 15,
+    "code": "JP",
+    "name": "Japan"
+  },
+  {
+    "id": 16,
+    "code": "MY",
+    "name": "Malaysia"
+  },
+  {
+    "id": 17,
+    "code": "MX",
+    "name": "Mexico"
+  },
+  {
+    "id": 18,
+    "code": "NL",
+    "name": "Netherlands"
+  },
+  {
+    "id": 25,
+    "code": "SE",
+    "name": "Sweden"
+  },
+  {
+    "id": 40,
+    "code": "IE",
+    "name": "Ireland"
+  },
+  {
+    "id": 38,
+    "code": "NG",
+    "name": "Nigeria"
+  },
+  {
+    "id": 9,
+    "code": "BR",
+    "name": "Brazil"
+  },
+  {
+    "id": 11,
+    "code": "CN",
+    "name": "China"
+  },
+  {
+    "id": 19,
+    "code": "NZ",
+    "name": "New Zealand"
+  },
+  {
+    "id": 20,
+    "code": "NO",
+    "name": "Norway"
+  },
+  {
+    "id": 22,
+    "code": "PT",
+    "name": "Portugal"
+  },
+  {
+    "id": 23,
+    "code": "SG",
+    "name": "Singapore"
+  },
+  {
+    "id": 27,
+    "code": "TH",
+    "name": "Thailand"
+  },
+  {
+    "id": 28,
+    "code": "VN",
+    "name": "Vietnam"
+  }
+]

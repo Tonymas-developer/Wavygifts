@@ -1,0 +1,8 @@
+<% if (typeof flash !== 'undefined' && flash) { %>
+  <% if (flash.success) { %>
+    <div class="flash-banner flash-success"><i class="bi bi-check-circle-fill me-1"></i> <%= flash.success %></div>
+  <% } %>
+  <% if (flash.error) { %>
+    <div class="flash-banner flash-error"><i class="bi bi-exclamation-circle-fill me-1"></i> <%= flash.error %></div>
+  <% } %>
+<% } %>

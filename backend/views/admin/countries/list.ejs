@@ -1,0 +1,58 @@
+<div class="row g-3">
+  <div class="col-lg-4">
+    <div class="admin-card">
+      <h3 class="h6 mb-3">Add country</h3>
+      <form method="POST" action="/admin/countries">
+        <div class="mb-2">
+          <label class="form-label">Country code (2 letters)</label>
+          <input type="text" name="code" class="form-control text-uppercase" maxlength="2" required>
+        </div>
+        <div class="mb-2">
+          <label class="form-label">Name</label>
+          <input type="text" name="name" class="form-control" required>
+        </div>
+        <div class="mb-2">
+          <label class="form-label">Currency</label>
+          <input type="text" name="currency" class="form-control" value="NGN">
+        </div>
+        <div class="mb-2">
+          <label class="form-label">Shipping fee (₦)</label>
+          <input type="number" step="0.01" name="shipping_fee" class="form-control" value="0">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Sort order</label>
+          <input type="number" name="sort_order" class="form-control" value="0">
+        </div>
+        <button class="btn btn-brand btn-sm w-100">Add country</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="col-lg-8">
+    <div class="admin-card">
+      <h3 class="h6 mb-3">Countries (<%= countries.length %>)</h3>
+      <div class="table-responsive">
+        <table class="table table-sm align-middle mb-0">
+          <thead><tr><th>Code</th><th>Name</th><th>Shipping fee</th><th>Active</th><th></th></tr></thead>
+          <tbody>
+            <% countries.forEach(function(c) { %>
+            <form method="POST" action="/admin/countries/<%= c._id %>" id="form-<%= c._id %>"></form>
+            <tr>
+                <td style="width:70px;"><input form="form-<%= c._id %>" type="text" name="code" value="<%= c.code %>" maxlength="2" class="form-control form-control-sm text-uppercase"></td>
+                <td><input form="form-<%= c._id %>" type="text" name="name" value="<%= c.name %>" class="form-control form-control-sm"></td>
+                <td style="width:130px;"><input form="form-<%= c._id %>" type="number" step="0.01" name="shipping_fee" value="<%= c.shippingFee %>" class="form-control form-control-sm"></td>
+                <td style="width:70px;"><input form="form-<%= c._id %>" type="checkbox" name="active" class="form-check-input" <%= c.active ? 'checked' : '' %>></td>
+                <td class="text-end" style="white-space:nowrap;">
+                  <button form="form-<%= c._id %>" class="btn btn-sm btn-outline-secondary" type="submit">Save</button>
+                  <form method="POST" action="/admin/countries/<%= c._id %>/delete" class="d-inline" data-confirm="Remove <%= c.name %>?">
+                    <button class="btn btn-sm btn-outline-danger" type="submit"><i class="bi bi-trash"></i></button>
+                  </form>
+                </td>
+            </tr>
+            <% }) %>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>

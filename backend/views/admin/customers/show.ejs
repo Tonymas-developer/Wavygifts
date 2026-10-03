@@ -1,0 +1,85 @@
+<div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+  <div>
+    <h2 class="h5 mb-1"><%= customer.name %></h2>
+    <div class="text-muted small"><%= customer.email %> · <%= customer.phone || 'No phone on file' %></div>
+  </div>
+  <div class="d-flex gap-2">
+    <form method="POST" action="/admin/customers/<%= customer._id %>/toggle-status" data-confirm="<%= customer.status === 'active' ? 'Suspend this customer?' : 'Reactivate this customer?' %>">
+      <button class="btn btn-sm <%= customer.status === 'active' ? 'btn-outline-danger' : 'btn-outline-success' %>">
+        <%= customer.status === 'active' ? 'Suspend account' : 'Reactivate account' %>
+      </button>
+    </form>
+    <a href="/admin/customers" class="btn btn-sm btn-outline-secondary">&larr; Back</a>
+  </div>
+</div>
+
+<div class="row g-3 mb-3">
+  <div class="col-md-4">
+    <div class="stat-card"><div class="icon"><i class="bi bi-receipt"></i></div><div><div class="value"><%= orders.length %></div><div class="label">Orders placed</div></div></div>
+  </div>
+  <div class="col-md-4">
+    <div class="stat-card"><div class="icon"><i class="bi bi-piggy-bank"></i></div><div><div class="value">₦<%= customer.cashbackBalance.toLocaleString('en-NG', {minimumFractionDigits:0}) %></div><div class="label">Cashback balance</div></div></div>
+  </div>
+  <div class="col-md-4">
+    <div class="stat-card"><div class="icon"><i class="bi bi-geo-alt"></i></div><div><div class="value"><%= customer.addresses.length %></div><div class="label">Saved addresses</div></div></div>
+  </div>
+</div>
+
+<div class="admin-card mb-3">
+  <h3 class="h6 mb-2">Adjust cashback balance</h3>
+  <p class="text-muted small mb-2">Use this for support cases — e.g. crediting <%= customer.name %> after a dispute. Use a negative amount to deduct.</p>
+  <form method="POST" action="/admin/cashback/adjust" class="d-flex gap-2 flex-wrap align-items-end">
+    <input type="hidden" name="user_id" value="<%= customer._id %>">
+    <input type="hidden" name="redirect_to" value="/admin/customers/<%= customer._id %>">
+    <div>
+      <label class="form-label small mb-1">Amount (₦)</label>
+      <input type="number" step="0.01" name="amount" class="form-control form-control-sm" style="width:140px;" required>
+    </div>
+    <div class="flex-grow-1" style="min-width:200px;">
+      <label class="form-label small mb-1">Note</label>
+      <input type="text" name="note" class="form-control form-control-sm" placeholder="Reason for this adjustment">
+    </div>
+    <button class="btn btn-sm btn-outline-secondary">Apply adjustment</button>
+  </form>
+</div>
+
+<div class="row g-3">
+  <div class="col-lg-7">
+    <div class="admin-card">
+      <h3 class="h6 mb-3">Order history</h3>
+      <table class="table table-sm align-middle mb-0">
+        <thead><tr><th>Reference</th><th>Status</th><th>Total</th><th></th></tr></thead>
+        <tbody>
+          <% if (orders.length === 0) { %><tr><td colspan="4" class="text-muted text-center py-3">No orders yet.</td></tr><% } %>
+          <% orders.forEach(function(o) { %>
+          <tr>
+            <td class="small fw-semibold"><%= o.reference %></td>
+            <td><span class="badge-status badge-<%= o.status %>"><%= o.status.replace('_',' ') %></span></td>
+            <td class="small">₦<%= o.total.toLocaleString('en-NG', {minimumFractionDigits:0}) %></td>
+            <td><a href="/admin/orders/<%= o._id %>" class="btn btn-sm btn-outline-secondary">View</a></td>
+          </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="col-lg-5">
+    <div class="admin-card">
+      <h3 class="h6 mb-3">Cashback history</h3>
+      <ul class="list-unstyled mb-0">
+        <% if (cashbackHistory.length === 0) { %><li class="text-muted small">No cashback activity yet.</li><% } %>
+        <% cashbackHistory.forEach(function(t) { %>
+        <li class="d-flex justify-content-between border-bottom pb-2 mb-2">
+          <div>
+            <div class="small fw-semibold text-capitalize"><%= t.type.replace('_',' ') %></div>
+            <div class="text-muted" style="font-size:0.75rem;"><%= t.createdAt.toDateString() %><%= t.note ? ' · ' + t.note : '' %></div>
+          </div>
+          <div class="<%= t.amount >= 0 ? 'text-success' : 'text-danger' %> fw-semibold small">
+            <%= t.amount >= 0 ? '+' : '' %>₦<%= t.amount.toLocaleString('en-NG', {minimumFractionDigits:0}) %>
+          </div>
+        </li>
+        <% }) %>
+      </ul>
+    </div>
+  </div>
+</div>
